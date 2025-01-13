@@ -25,9 +25,9 @@
 
 The purpose of this application is to help scientists and technicians to manage sensors, measurement setups and campaigns. The application aims to handle all relevant information about the entities, where the real data is managed in a separate time series management system. The application is currently developed as a [DataHub tool](https://datahub.erde-und-umwelt.de/en/tools-and-services). The first version of the SMS was published by the HubTerra Group in autumn 2022. For an overview of the existing versions and significant changes, see [here](SMSVersions).
 
-**If you need help using the tool, start **[**here**](FirstStart)
+**If you need help using the tool, start** [**here**](FirstStart)
 
-**If you further want to actively participate in improving the SMS or need any guidance and help, please become part of the **[**SMS Community**](SMS%20Community)
+**If you further want to actively participate in improving the SMS or need any guidance and help, please become part of the** [**SMS Community**](SMS%20Community)
 
 ## Landing page
 
