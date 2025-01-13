@@ -1,4 +1,4 @@
-![grafik](uploads/27691554baf0bbfa1dbee94afd248078/grafik.png)
+<img src="https://github.com/user-attachments/assets/0b530f56-4ee5-4f62-9af4-b11ce8c0d2e1" height="200px" />
 
 # Wiki
 
