@@ -1,11 +1,6 @@
 ## Access to SMS
 
-Currently, several separate instances are hosted at the centers:
-
-* [UFZ](https://web.app.ufz.de/sms) (https://web.app.ufz.de/sms/)
-* [GFZ](https://sensors.gfz-potsdam.de/) (https://sensors.gfz-potsdam.de)
-* [KIT](https://sms.atmohub.kit.edu/) (https://sms.atmohub.kit.edu/)
-* [FZJ](https://sms.earth-data.fz-juelich.de/) (https://sms.earth-data.fz-juelich.de/)
+Currently, the app is hosted at https://pid-sms.bodc.uk/
 
 ##### Login for UFZ employees (with UFZ Credentials)
 
@@ -40,13 +35,9 @@ After the successful login can see your initials in the top right corner. <span 
 
 Additional to the productive systems there also some test instances. Their purpose is mainly to allow testing & demo use cases of new SMS releases. However they can also be used as playground to test the functionality for new users, without affecting the productive systems.
 
-They can be found here:
-
-* [UFZ](https://webapp-stage.intranet.ufz.de/sms/) (https://webapp-stage.intranet.de/sms)
-* [GFZ](https://sensors-sandbox.gfz-potsdam.de/) (https://sensors-sandbox.gfz-potsdam.de/)
+It can be found here: https://pid-sms-tst.bodc.uk/
 
 Please note:
 
 - the instances are only reachable within the networks of the specific instituts - they are not public
 - the data you insert there are likely to be modified or deleted in some point in time
-- in case you never logged in with the https://login-dev.helmholtz.de server, then you have to go through a short registration procedure. Your account will be usable within some minutes.
