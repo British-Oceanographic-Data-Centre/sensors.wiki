@@ -1,8 +1,13 @@
 For learning the basic concepts as well as the usage of the SMS, we have prepared a couple of tutorial videos. The list of videos might be extended in the future for demonstrating new features and developments. 
 
 ### Introduction
-![Part_1_-_Intro_and_Basic_Concepts](uploads/c9240c69d6e32cc71f8f5c5c451394be/Part_1_-_Intro_and_Basic_Concepts.mp4)
+
+https://github.com/user-attachments/assets/02cbfdf9-b521-4cc7-9974-6c5bc198dd84
+
 ### SMS Devices
-![Part_2_-_Device_integration](uploads/28221f102a80a81e8b42fb676399693a/Part_2_-_Device_integration.mp4)
+
+https://github.com/user-attachments/assets/186a430f-96eb-4eb4-a172-ad46292d687f
+
 ### SMS Configurations
-![Part_3_-_Configuration_Overview](uploads/afa878f58627712680f3c3999d9f8d6c/Part_3_-_Configuration_Overview.mp4)
+
+https://github.com/user-attachments/assets/5a645812-f2a8-4589-99fc-af79c484e513
