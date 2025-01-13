@@ -30,7 +30,7 @@ The process is very similar to the one for UFZ employees:
 
 External users can use Helmholtz-AAI to login with there home institute. The process is almost identical as for the GFZ login.
 
-Please note: If you want to use some of the login methods not related to scientific institutes, you may need to get unlocked by the HIFIS support. This is a process that is quite fast in general, but if there are any problems, feel free to contact support@hifis.net.
+Please note: If you want to use some of the login methods not related to scientific institutes, you may need to get unlocked by the HIFIS support. This is a process that is quite fast in general, but if there are any problems, feel free to contact enquiries@bodc.ac.uk.
 
 ##### After the login
 

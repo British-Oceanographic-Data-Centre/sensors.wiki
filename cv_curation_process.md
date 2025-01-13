@@ -51,17 +51,7 @@ It is now the task of one of the curators to check your new entry & decide if it
 
 To make that process more transparent we create an issue in the SMS-CV gitlab board for every submitted entry (https://codebase.helmholtz.cloud/hub-terra/sms/sms-cv/-/issues), so that there can be some discussion about the new suggestion.
 
-In order to help the scientists in the curation process, we try to split the curation with support of various communities.
-
-Some of the contact points (for further questions) can be found here:
-
-| Community | mail address |
-|-----------|--------------|
-| UFZ | sms-curator@ufz.de |
-| GFZ Hydrology | heiko.thoss@gfz-potsdam.de |
-| KIT | sms-curator@lists.kit.edu |
-
-If you are not affected by any of those communities, feel free to contact datahub-support@gfz-potsdam.de
+Contact: enquiries@bodc.ac.uk
 
 ## Provenance (or find the needle in the haystack)
 

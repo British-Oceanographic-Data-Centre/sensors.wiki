@@ -72,9 +72,7 @@ In general the access of the controlled vocabulary via the API is open to everyo
 So you could get a list of compartments for example opening:
 https://sensors.gfz-potsdam.de/cv/api/v1/compartments/
 
-If you want to have access to the application to manage those entries, you can check the table of mail addresses in [cv_curration_process](./cv_curration_process).
-
-If you can't contact one of them, feel free to write an email to [datahub-support@gfz-potsdam.de](mailto:datahub-support@gfz-potsdam.de)
+If you want to have access to the application to manage those entries write an email to [enquiries@bodc.ac.uk](mailto:enquiries@bodc.ac.uk)
 
 ## Why can't I delete my own devices?
 
