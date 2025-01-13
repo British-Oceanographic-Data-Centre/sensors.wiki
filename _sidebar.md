@@ -19,6 +19,6 @@
   - [API](API)
   - [FAQ](FAQ)
   - [Feedback and bug report](Feedback)
-  - [SMS Community](SMS Community)
-  - [SMS Tutorial Videos](SMS Tutorial Videos)
+  - [SMS Community](SMS-Community)
+  - [SMS Tutorial Videos](SMS-Tutorial-Videos)
   - [version history](SMSVersions)
