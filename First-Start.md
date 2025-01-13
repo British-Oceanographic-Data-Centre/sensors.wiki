@@ -29,7 +29,7 @@ Please note: If you want to use some of the login methods not related to scienti
 
 ##### After the login
 
-After the successful login can see your initials in the top right corner. <span dir="">Now you are ready to use SMS.</span> <span dir="">Start with a short introduction to using the system </span>[<span dir="">here</span>](How_to_use_SMS)
+After the successful login can see your initials in the top right corner. <span dir="">Now you are ready to use SMS.</span> <span dir="">Start with a short introduction to using the system </span>[<span dir="">here</span>](How-to-use-SMS)
 
 ## Test instances
 

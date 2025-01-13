@@ -59,7 +59,7 @@ The platform type specifies the general type of the platform (e.g. vessel or veh
 
 #### manufacturer (list / optional)
 
-Specification of the manufacturer of the platform as a selection list. If you cannot find a suitable entry and want to create a new manufacturer entry, please continue reading the chapter [controlled vocabular curation process](cv_curation_process).
+Specification of the manufacturer of the platform as a selection list. If you cannot find a suitable entry and want to create a new manufacturer entry, please continue reading the chapter [controlled vocabular curation process](CV-curation-process).
 
 #### platform model (list / optional)
 

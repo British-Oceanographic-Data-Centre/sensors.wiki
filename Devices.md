@@ -64,7 +64,7 @@ The device type specifies the general type of the device (e.g. gravimeter or man
 
 ###### manufacturer (list / optional)
 
-Specification of the manufacturer of the device as a selection list. If you cannot find a suitable entry and want to create a new manufacturer entry, please continue reading the chapter [controlled vocabulary curation process](cv_curation_process).
+Specification of the manufacturer of the device as a selection list. If you cannot find a suitable entry and want to create a new manufacturer entry, please continue reading the chapter [controlled vocabulary curation process](CV-curation-process).
 
 If you have a manual or technical data sheet at hand it is best practice to insert the name exactly as written there.
 
