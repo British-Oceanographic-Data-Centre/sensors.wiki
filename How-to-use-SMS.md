@@ -1,6 +1,3 @@
----
-title: How to use the SMS
----
 # How to use SMS
 
 ### Learning the SMS with video tutorials
