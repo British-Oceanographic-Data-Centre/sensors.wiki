@@ -1,6 +1,3 @@
----
-title: CV curation process
----
 Most of the selected lists that are in use by the Sensor Management System are managed in a separate application - the **Controlled Vocabulary (CV)**.
 
 ![image](uploads/eb6663984b2c6ff04dbcf9cfde2fcac0/image.png)
