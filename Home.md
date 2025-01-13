@@ -47,7 +47,7 @@ More information about devices, platforms & configurations and the start page ca
 
 In most cases you can see the navigation bar on the left side. https://codebase.helmholtz.cloud/hub-terra/sms/service-desk/-/wikis/FirstStart#access-to-sms 
 
-![sidebar_SMS_11-2024.PNG](uploads/2a503816bd4a5a550691c06c84ffc893/sidebar_SMS_11-2024.PNG){width=127 height=304}
+<img src="uploads/2a503816bd4a5a550691c06c84ffc893/sidebar_SMS_11-2024.PNG" width="127" height="304" />
 
 If your browser window is rather small, then you can have a button to extend it: ![image](uploads/bbdbefa0b9d65de1865c534e408decc5/image.png) You can find it on the left side of the header at the top of the page.
 

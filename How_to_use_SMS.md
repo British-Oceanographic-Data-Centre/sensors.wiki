@@ -32,7 +32,7 @@ The sensor management module menu is divided into the following areas, which are
 
 ##### sidbar menu overview
 
-![sidebar_SMS_11-2024.PNG](uploads/3bc776e1c35cd074aff179f3c1cb71d3/sidebar_SMS_11-2024.PNG){width=127 height=304}
+<img src="uploads/3bc776e1c35cd074aff179f3c1cb71d3/sidebar_SMS_11-2024.PNG" width="127" height="304" />
 
 * The top menu item _Home_ leads back to the start screen.
 * The [Devices](Devices) area is for creating and editing devices and sensors.
