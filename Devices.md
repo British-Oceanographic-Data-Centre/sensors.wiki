@@ -20,7 +20,7 @@ You can **export** your (search-)list as a structured csv-file by clicking the s
 
 ### Create new devices
 
-To **create a new device** use the _New Device_-button at the top right corner and a new editing window will open. Here you have the opportunity to enter all relevant information about the device. In some fields you can select from defined entries. In this field entries can be searched for by entering search terms directly into the field. Only when the [Basic Data](https://codebase.helmholtz.cloud/hub-terra/sms/service-desk/-/wikis/Devices#basic-data) page has been correctly filled out and saved the other tabs can be filled.
+To **create a new device** use the _New Device_-button at the top right corner and a new editing window will open. Here you have the opportunity to enter all relevant information about the device. In some fields you can select from defined entries. In this field entries can be searched for by entering search terms directly into the field. Only when the [Basic Data](https://github.com/British-Oceanographic-Data-Centre/sensors/wiki/Devices#basic-data) page has been correctly filled out and saved the other tabs can be filled.
 
 #### Basic data
 

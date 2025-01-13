@@ -45,7 +45,7 @@ In case you are logged in there additional buttons to open the dialogs to add de
 
 More information about devices, platforms & configurations and the start page can be found [here](How_to_use_SMS#sms-window-overview).
 
-In most cases you can see the navigation bar on the left side. https://codebase.helmholtz.cloud/hub-terra/sms/service-desk/-/wikis/FirstStart#access-to-sms 
+In most cases you can see the navigation bar on the left side.
 
 <img src="uploads/2a503816bd4a5a550691c06c84ffc893/sidebar_SMS_11-2024.PNG" width="127" height="304" />
 
