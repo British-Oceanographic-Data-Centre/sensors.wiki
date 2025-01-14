@@ -2,7 +2,7 @@ Most of the selected lists that are in use by the Sensor Management System are m
 
 ![image](uploads/eb6663984b2c6ff04dbcf9cfde2fcac0/image.png)
 
-There is a central CV instance https://sms-cv.helmholtz.cloud/ for all of the public SMS instances.
+There is a central CV instance https://pid-sms.bodc.uk/cv for all of the public SMS instances.
 
 Lists with controlled vocabulary are currently available for the following entries in the SMS:
 
@@ -19,7 +19,7 @@ Lists with controlled vocabulary are currently available for the following entri
 - site usages
 - software types
 - status (device/platform)
-- units (measured quantity/resulution)
+- units (measured quantity/resolution)
 
 To make it simple to start the process of adding new entries, users of the sms have the option to suggest new entries.
 
