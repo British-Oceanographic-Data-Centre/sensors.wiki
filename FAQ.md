@@ -82,4 +82,4 @@ Archiving a device means that it can no longer be used in upcoming configuration
 
 If you really want to have the device deleted, you can ask the administrator of the SMS instance that you use.
 
-In case you have just test data for the deviecs, please consider using the [SMS Sandbox](https://sensors-sandbox.gfz-potsdam.de).
+In case you have just test data for the deviecs, please consider using the [test server](https://pid-sms-tst.bodc.uk/).
